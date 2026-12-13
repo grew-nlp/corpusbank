@@ -18,19 +18,13 @@
   {
     "id": "SUD-FraCaS-fr",
     "lang": "fr",
-    "directory": "${RESOURCES}/FraCas-fr/syntax",
+    "directory": "${RESOURCES}/gitlab.inria.fr/amblard/FraCas-fr/syntax",
     "files": ["fracas_french_sud.conll"]
-  },
-  {
-    "id": "DSUD-FraCaS-fr",
-    "lang": "fr",
-    "directory": "${RESOURCES}/FraCas-fr/syntax",
-    "files": ["fracas_french_dsud.conll"]
   },
   {
     "id": "UD-FraCaS-fr",
     "lang": "fr",
-    "directory": "${RESOURCES}/FraCas-fr/syntax",
+    "directory": "${RESOURCES}/gitlab.inria.fr/amblard/FraCas-fr/syntax",
     "files": ["fracas_french_ud.conll"]
   },
   

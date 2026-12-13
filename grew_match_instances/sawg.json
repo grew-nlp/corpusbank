@@ -16,7 +16,6 @@
     "default": "SUD-FraCaS-fr",
     "corpora": [
       "SUD-FraCaS-fr",
-      "DSUD-FraCaS-fr",
       "UD-FraCaS-fr",
       "UD-FraCaS-en"
     ]
